@@ -1,0 +1,7 @@
+torch
+gymnasium
+numpy
+matplotlib
+tqdm
+tensorboard
+pettingzoo
